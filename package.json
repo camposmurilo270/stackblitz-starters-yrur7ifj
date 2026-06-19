@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agrinho 2026 - Conectando Campo e Futuro</title>
+    <style>
+        /* Estilos Globais */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f9f4;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Cabeçalho */
+        header {
+            background: linear-gradient(135deg, #1e5c2b, #2e8b57);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+            border-bottom: 5px solid #ffcc00;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            font-weight: 300;
+        }
+
+        /* Container Principal */
+        .container {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        /* Seção Sobre */
+        .about-section {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .about-section h2 {
+            color: #1e5c2b;
+            margin-bottom: 15px;
+        }
+
+        /* Grid de Pilares/Projetos */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            border-top: 4px solid #2e8b57;
+            transition: transform 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            color: #1e5c2b;
+            margin-bottom: 12px;
+        }
+
+        /* Rodapé */
+        footer {
+            background-color: #1e5c2b;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9rem;
+            margin-top: 40px;
+        }
+
+        footer span {
+            color: #ffcc00;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Cabeçalho do Site -->
+    <header>
+        <h1>Agrinho 2026</h1>
+        <p>Inovação, Tecnologia e Sustentabilidade no Campo</p>
+    </header>
+
+    <!-- Conteúdo Principal -->
+    <div class="container">
+        
+        <!-- Seção de Introdução -->
+        <section class="about-section">
+            <h2>O Futuro do Agronegócio Inteligente</h2>
+            <p>O Programa Agrinho 2026 incentiva as novas gerações a pensar em soluções digitais e práticas sustentáveis para o campo. A tecnologia transforma a produção de alimentos e preserva o meio ambiente.</p>
+        </section>
+
+        <!-- Três Pilares Tecnológicos do Agrinho -->
+        <section class="grid">
+            
+            <div class="card">
+                <h3>🌱 Sustentabilidade</h3>
+                <p>Uso inteligente da água, rotação de culturas e preservação do solo para garantir alimentos saudáveis para o futuro.</p>
+            </div>
+
+            <div class="card">
+                <h3>🚀 Drones e Sensores</h3>
+                <p>Monitoramento de lavouras em tempo real com drones, identificando pragas e falhas no plantio com alta precisão.</p>
+            </div>
+
+            <div class="card">
+                <h3>📊 Inteligência Artificial</h3>
+                <p>Análise de dados do clima e do solo para ajudar o produtor rural a tomar as melhores decisões na colheita.</p>
+            </div>
+
+        </section>
+
+    </div>
+    
